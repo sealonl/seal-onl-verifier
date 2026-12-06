@@ -46,8 +46,8 @@ chmod +x verify-seal.sh
 ## Documentation & Guides
 - **Generate or Verify a File Seal Online (Local RAM):** [SEAL.ONL](https://seal.onl/)
 - **Live Text Hashing & Avalanche Effect Simulator:** [SHA-512 Simulator](https://seal.onl/sha512-simulator.php)
-- **Step-by-Step CLI Guide (OpenSSL, certutil, shasum):** [Offline Verification Guide](https://seal.onl)
-- **How to Protect Files & ZIP Archives Without Uploading:** [File Proof Guide](https://seal.onl)
+- **Step-by-Step CLI Guide (OpenSSL, certutil, shasum):** [Offline Verification Guide](https://seal.onl/guide-offline-verification.php)
+- **How to Protect Files & ZIP Archives Without Uploading:** [File Proof Guide](https://seal.onl/guide-proof-of-existence.php)
 
 ## License
 MIT License — free to audit, fork, and use in air-gapped or enterprise verification workflows.
