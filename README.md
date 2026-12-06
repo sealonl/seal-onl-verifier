@@ -5,7 +5,7 @@ Lightweight, zero-dependency command-line utilities to independently counter-ver
 ## Why Client-Side SHA-512?
 - **100% Client-Side & Zero Uploads:** Files are hashed locally inside browser RAM using the native W3C Web Crypto API (`crypto.subtle.digest`). Nothing is ever transmitted over the network or stored in a database.
 - **Quantum-Resistant Primitive:** Uses standard 128-character hexadecimal **SHA-512** digests (256-bit classical collision resistance, 256-bit quantum pre-image resistance) with zero server-held private keys.
-- **No Vendor Lock-In:** Any seal generated on [SEAL.ONL](https://seal.onl) or tested in the [Live SHA-512 Simulator](https://seal.onl) can be independently verified offline decades later using standard OS utilities.
+- **No Vendor Lock-In:** Any seal generated on [SEAL.ONL](https://seal.onl) or tested in the [Live SHA-512 Simulator](https://seal.onl/sha512-simulator.php) can be independently verified offline decades later using standard OS utilities.
 
 ---
 
